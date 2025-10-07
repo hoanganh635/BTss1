@@ -4,8 +4,9 @@ int main(){
 	
 	int a = 5,b = 10, c = 15;
 	float s;
-	s = (sqrt((a*a)+(b*b)) / (c+1)) + ((a*b) - c) - sqrt((abs(a-b) + (c*c)));
+    s = (sqrt((a * a) + (b * b)) / (c + 1)) + ((float)(a * b) / c) - sqrt(fabs(a - b) + (c * c));	
 	printf("s = %f",s);
 	
 	return 0;
 }
+
